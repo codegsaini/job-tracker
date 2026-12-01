@@ -1,97 +1,97 @@
 {
-"updated": "2026-11-30T08:34:43+00:00",
+"updated": "2026-12-01T02:22:08+00:00",
 "sources": {
 "workday": {
 "label": "Workday",
-"last_run": "2026-11-30T08:34:43+00:00",
+"last_run": "2026-12-01T02:22:08+00:00",
 "ok": true,
 "error": null,
 "warnings": [
-"workday/Intel: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
 "workday/Mastercard: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
-"workday/HP: 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
-"workday/Accenture: 429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs",
-"workday/Adobe: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
-"workday/Micron: 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs",
-"workday/Morgan Stanley: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs",
-"workday/Barclays: 429 Client Error: Too Many Requests for url: https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs",
+"workday/Intel: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
+"workday/Salesforce: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs",
 "workday/PwC: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs",
-"workday/Qualcomm: 429 Client Error: Too Many Requests for url: https://qualcomm.wd12.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
+"workday/Accenture: 429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs",
+"workday/HP: 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
+"workday/Micron: 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs",
+"workday/Adobe: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
+"workday/Morgan Stanley: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs",
+"workday/NVIDIA: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
 ],
-"fetched": 788,
-"matched": 156,
-"new": 36,
-"seconds": 267.8
+"fetched": 187,
+"matched": 56,
+"new": 3,
+"seconds": 134.0
 },
 "greenhouse": {
 "label": "Greenhouse",
-"last_run": "2026-11-30T08:34:43+00:00",
+"last_run": "2026-12-01T02:22:08+00:00",
 "ok": true,
 "error": null,
 "warnings": [],
-"fetched": 3356,
-"matched": 41,
+"fetched": 3343,
+"matched": 40,
 "new": 0,
-"seconds": 0.4
+"seconds": 0.5
 },
 "lever": {
 "label": "Lever",
-"last_run": "2026-11-30T08:34:43+00:00",
+"last_run": "2026-12-01T02:22:08+00:00",
 "ok": true,
 "error": null,
 "warnings": [],
-"fetched": 305,
+"fetched": 308,
 "matched": 3,
 "new": 0,
-"seconds": 0.3
+"seconds": 2.6
 },
 "smartrecruiters": {
 "label": "SmartRecruiters",
-"last_run": "2026-11-30T08:34:43+00:00",
+"last_run": "2026-12-01T02:22:08+00:00",
 "ok": true,
 "error": null,
 "warnings": [],
-"fetched": 2214,
-"matched": 245,
-"new": 2,
-"seconds": 8.6
+"fetched": 2210,
+"matched": 238,
+"new": 1,
+"seconds": 8.4
 },
 "amazon": {
 "label": "Amazon",
-"last_run": "2026-11-30T08:34:43+00:00",
+"last_run": "2026-12-01T02:22:08+00:00",
 "ok": true,
 "error": null,
 "warnings": [],
-"fetched": 1521,
-"matched": 60,
+"fetched": 1522,
+"matched": 54,
 "new": 1,
-"seconds": 8.0
+"seconds": 7.1
 },
 "microsoft": {
 "label": "Microsoft",
-"last_run": "2026-11-30T08:34:43+00:00",
+"last_run": "2026-12-01T02:22:08+00:00",
 "ok": true,
 "error": null,
 "warnings": [],
-"fetched": 375,
-"matched": 184,
+"fetched": 362,
+"matched": 177,
 "new": 0,
-"seconds": 88.0
+"seconds": 87.3
 },
 "linkedin": {
 "label": "LinkedIn",
-"last_run": "2026-11-30T08:34:43+00:00",
+"last_run": "2026-12-01T02:22:08+00:00",
 "ok": true,
 "error": null,
 "warnings": [],
-"fetched": 159,
-"matched": 140,
-"new": 35,
-"seconds": 42.1
+"fetched": 160,
+"matched": 127,
+"new": 58,
+"seconds": 90.4
 },
 "email_alerts": {
 "label": "Email alerts",
-"last_run": "2026-11-30T08:34:43+00:00",
+"last_run": "2026-12-01T02:22:08+00:00",
 "ok": true,
 "error": null,
 "warnings": [
@@ -104,7 +104,7 @@
 },
 "jsearch": {
 "label": "Google Jobs",
-"last_run": "2026-11-30T08:34:43+00:00",
+"last_run": "2026-12-01T02:22:08+00:00",
 "ok": true,
 "error": null,
 "warnings": [
@@ -117,6 +117,825 @@
 }
 },
 "jobs": [
+{
+"id": "workday:citi:261009313",
+"title": "Full Stack Java Software Engineer",
+"company": "Citi",
+"location": "Pune Maharashtra India",
+"url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Full-Stack-Java-Software-Engineer_261009313",
+"source": "workday",
+"posted": "2026-12-01T02:23:15+00:00",
+"remote": false,
+"source_label": "Workday",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496563115",
+"title": "StashFin - DevOps Engineer",
+"company": "Stashfin",
+"location": "Gurugram, Haryana, India",
+"url": "https://www.linkedin.com/jobs/view/4496563115",
+"source": "linkedin",
+"posted": "2026-12-01T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496246486",
+"title": "Lead Data Engineer",
+"company": "InOpTra Digital",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4496246486",
+"source": "linkedin",
+"posted": "2026-12-01T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496256070",
+"title": "Data Engineer",
+"company": "InOpTra Digital",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4496256070",
+"source": "linkedin",
+"posted": "2026-12-01T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496551723",
+"title": "F22 LABS - Senior Frontend Engineer - TypeScript/React",
+"company": "F22 Labs",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4496551723",
+"source": "linkedin",
+"posted": "2026-12-01T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "smartrecruiters:744000164254419",
+"title": "Embedded C++ Developer",
+"company": "Bosch Group",
+"location": "coimbatore, , India",
+"url": "https://jobs.smartrecruiters.com/BoschGroup/744000164254419",
+"source": "smartrecruiters",
+"posted": "2026-11-30T09:34:55+00:00",
+"remote": false,
+"source_label": "SmartRecruiters",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "amazon:10617042",
+"title": "WiFi Test Engineer, eero",
+"company": "Amazon",
+"location": "Chennai, Tamil Nadu, IND",
+"url": "https://www.amazon.jobs/en/jobs/10617042/wifi-test-engineer-eero",
+"source": "amazon",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "Amazon",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4494549932",
+"title": "Software Engineer II",
+"company": "Mastercard",
+"location": "Pune Division, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4494549932",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4494561132",
+"title": "Software Engineer - Data Management",
+"company": "IBM",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4494561132",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496334615",
+"title": "Senior Software Engineer - C#, .Net & ASP.Net Core",
+"company": "Wells Fargo",
+"location": "Greater Hyderabad Area",
+"url": "https://www.linkedin.com/jobs/view/4496334615",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496330915",
+"title": "Sr. Software Developer (Full Stack)",
+"company": "Emerson",
+"location": "Pune Division, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4496330915",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4495625122",
+"title": "Backend Engineer (Python)",
+"company": "Xloud Technologies",
+"location": "New Delhi, Delhi, India",
+"url": "https://www.linkedin.com/jobs/view/4495625122",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4495937359",
+"title": "Microservices JAVA with GCP-Software Engineer II",
+"company": "Deloitte",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4495937359",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4480993617",
+"title": "Back-End Software Engineer",
+"company": "Light & Wonder",
+"location": "Pune Division, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4480993617",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4408781172",
+"title": "Software Engineer-Senior II-1",
+"company": "FedEx",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4408781172",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496331408",
+"title": "Java Backend Developer ( 3-6 years of experience in Java backend technologies -payment domain preferred)",
+"company": "Global Payments Inc.",
+"location": "Pune/Pimpri-Chinchwad Area",
+"url": "https://www.linkedin.com/jobs/view/4496331408",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4494549183",
+"title": "Software Engineer",
+"company": "IQWorks",
+"location": "New Delhi, Delhi, India",
+"url": "https://www.linkedin.com/jobs/view/4494549183",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4495968204",
+"title": "Software Development Engineer II",
+"company": "Tesco Bengaluru",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4495968204",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4495994091",
+"title": "Engineer 2, DevOps",
+"company": "Comcast",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4495994091",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496326939",
+"title": "Lead DevOps Engineer",
+"company": "Ciklum India",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4496326939",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496343253",
+"title": "R&D DevOps engineer - IDC",
+"company": "Hitachi Energy",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4496343253",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4470385668",
+"title": "Cloud DevOps Engineer",
+"company": "UPS",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4470385668",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4494541055",
+"title": "DevOps Engineer",
+"company": "Denec Corporation",
+"location": "Pune City, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4494541055",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496319970",
+"title": "Sr DevOps Engineer",
+"company": "HERE Technologies",
+"location": "Mumbai Metropolitan Region",
+"url": "https://www.linkedin.com/jobs/view/4496319970",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4436197883",
+"title": "Cloud Platforms Infrastructure Engineer",
+"company": "Guidehouse",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4436197883",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4494515615",
+"title": "Tech & Digital-Lead- Cloud Engineer",
+"company": "HDFC Bank",
+"location": "Navi Mumbai, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4494515615",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4494524417",
+"title": "EY-GDS Consulting-D and A-GCP Data Engineer-Senior",
+"company": "EY",
+"location": "Trivandrum, Kerala, India",
+"url": "https://www.linkedin.com/jobs/view/4494524417",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4480945546",
+"title": "Data Engineer -Databricks - Tieto Tech Consulting (m/f/d)",
+"company": "Tieto",
+"location": "Pune Division, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4480945546",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4494565253",
+"title": "Senior Data Engineer",
+"company": "Takeda",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4494565253",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4470185587",
+"title": "Associate Data Engineer",
+"company": "TaskUs",
+"location": "Mumbai Metropolitan Region",
+"url": "https://www.linkedin.com/jobs/view/4470185587",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496214882",
+"title": "Python Software Engineer",
+"company": "Glencore",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4496214882",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4495912990",
+"title": "Back End Developer (Python/Django)",
+"company": "PrivateCircle",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4495912990",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496344143",
+"title": "Software Engineer-Python, Cloude, K8, Kafka, Exp-3-6 Yrs, Bangalore",
+"company": "Cisco",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4496344143",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4494542885",
+"title": "Senior AI Backend Engineer",
+"company": "Version 1",
+"location": "Mumbai Metropolitan Region",
+"url": "https://www.linkedin.com/jobs/view/4494542885",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496383549",
+"title": "Python Developer",
+"company": "BNP Paribas",
+"location": "Mumbai, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4496383549",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496314813",
+"title": "Java Software Engineer with Clickhouse",
+"company": "Luxoft",
+"location": "Pune District, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4496314813",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496346891",
+"title": "Lead Java Engineer",
+"company": "Virtusa",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4496346891",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4495941167",
+"title": "Senior Software Engineer - .Net Fullstack",
+"company": "Atlas Copco Group",
+"location": "Pune Division, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4495941167",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4424876477",
+"title": "Senior Software Engineer",
+"company": "Milliman India",
+"location": "Gurgaon, Haryana, India",
+"url": "https://www.linkedin.com/jobs/view/4424876477",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4495981175",
+"title": "Java Angular Fullstack Developer",
+"company": "Insight International (UK) Ltd",
+"location": "Hyderabad, Telangana, India",
+"url": "https://www.linkedin.com/jobs/view/4495981175",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496315841",
+"title": "Senior Software Engineer",
+"company": "SourcingXPress",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4496315841",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4495931754",
+"title": "AI Java Full Stack Engineer",
+"company": "Dedalus",
+"location": "Greater Chennai Area",
+"url": "https://www.linkedin.com/jobs/view/4495931754",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4465805327",
+"title": "Senior Software Engineer II",
+"company": "Apollo.io",
+"location": "Bengaluru East, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4465805327",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496320795",
+"title": "Senior Backend Engineer",
+"company": "SourcingXPress",
+"location": "Gurugram, Haryana, India",
+"url": "https://www.linkedin.com/jobs/view/4496320795",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496213095",
+"title": "Software Engineer-Front End",
+"company": "Air Arabia",
+"location": "Pune Division, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4496213095",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496393109",
+"title": "Software Engineer-Front End",
+"company": "ISA",
+"location": "Pune Division, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4496393109",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4494540726",
+"title": "Front-End Developer (React.js) (f/m/d)",
+"company": "Thinkproject",
+"location": "Pune Division, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4494540726",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4494521862",
+"title": "Frontend Engineer",
+"company": "algoleap",
+"location": "Hyderabad, Telangana, India",
+"url": "https://www.linkedin.com/jobs/view/4494521862",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4448333374",
+"title": "Web Developer",
+"company": "Accenture in India",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4448333374",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4495942317",
+"title": "SRE",
+"company": "Zensar Technologies",
+"location": "Pune Division, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4495942317",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496382303",
+"title": "Associate, SRE Ops, Site Reliability Engineering",
+"company": "DBS Bank",
+"location": "Hyderabad, Telangana, India",
+"url": "https://www.linkedin.com/jobs/view/4496382303",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4495931630",
+"title": "QA Engineer / Software Tester",
+"company": "iZOOlogic",
+"location": "Jaipur, Rajasthan, India",
+"url": "https://www.linkedin.com/jobs/view/4495931630",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4495940068",
+"title": "AI-Augmented CX Test Engineer",
+"company": "Cognizant",
+"location": "Bangalore Urban, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4495940068",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4427621182",
+"title": "Sr Test Engineer - Automation",
+"company": "Clean Harbors",
+"location": "Hyderabad, Telangana, India",
+"url": "https://www.linkedin.com/jobs/view/4427621182",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4496333709",
+"title": "QA Automation Engineer (Storage Domain)",
+"company": "Hitachi Vantara",
+"location": "Greater Kolkata Area",
+"url": "https://www.linkedin.com/jobs/view/4496333709",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4480967423",
+"title": "RPA Developer II (Automation Anywhere A360)",
+"company": "CME Group",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4480967423",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4494554894",
+"title": "Automation Engineer Specialist",
+"company": "FNZ",
+"location": "Gurugram, Haryana, India",
+"url": "https://www.linkedin.com/jobs/view/4494554894",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4494558132",
+"title": "Robotics & Automation Engineer",
+"company": "Stahl Kitchens",
+"location": "Pune City, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4494558132",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4494558753",
+"title": "Senior Automation Engineer",
+"company": "FNZ",
+"location": "Gurugram, Haryana, India",
+"url": "https://www.linkedin.com/jobs/view/4494558753",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4495982535",
+"title": "QA Automation Engineer | Java, Playwright, Selenium",
+"company": "Synechron",
+"location": "Pune Division, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4495982535",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "linkedin:4494521821",
+"title": "SCADA PLC Developer",
+"company": "StafinGo",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4494521821",
+"source": "linkedin",
+"posted": "2026-11-30T00:00:00+00:00",
+"remote": false,
+"source_label": "LinkedIn",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "workday:ms:PT-JR043345",
+"title": "Senior Software Engineer (Senior Manager) - Parametric",
+"company": "Morgan Stanley",
+"location": "Mumbai, India",
+"url": "https://ms.wd5.myworkdayjobs.com/External/job/Mumbai-India/Senior-Software-Engineer--Senior-Manager----Parametric_PT-JR043345-1",
+"source": "workday",
+"posted": "2026-11-01T02:23:14+00:00",
+"remote": false,
+"source_label": "Workday",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
+{
+"id": "workday:hp:3165857",
+"title": "Backend Developer ( Go Lang)",
+"company": "HP",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Software-Application-Engineer_3165857",
+"source": "workday",
+"posted": "2026-11-01T02:22:30+00:00",
+"remote": false,
+"source_label": "Workday",
+"first_seen": "2026-12-01T02:22:08+00:00",
+"last_seen": "2026-12-01T02:22:08+00:00"
+},
 {
 "id": "workday:salesforce:JR369762",
 "title": "Cloud Account Executive - Marketing cloud, BFSI",
@@ -141,7 +960,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000164220669",
@@ -154,7 +973,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10616235",
@@ -167,7 +986,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4454986706",
@@ -180,7 +999,7 @@
 "remote": false,
 "source_label": "LinkedIn",
 "first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4496322111",
@@ -193,7 +1012,7 @@
 "remote": false,
 "source_label": "LinkedIn",
 "first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4494298713",
@@ -206,7 +1025,7 @@
 "remote": false,
 "source_label": "LinkedIn",
 "first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4496305724",
@@ -245,7 +1064,7 @@
 "remote": false,
 "source_label": "LinkedIn",
 "first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4467856080",
@@ -323,7 +1142,7 @@
 "remote": false,
 "source_label": "LinkedIn",
 "first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4496314212",
@@ -414,7 +1233,7 @@
 "remote": false,
 "source_label": "LinkedIn",
 "first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4495680725",
@@ -427,7 +1246,7 @@
 "remote": false,
 "source_label": "LinkedIn",
 "first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4454753614",
@@ -453,7 +1272,7 @@
 "remote": false,
 "source_label": "LinkedIn",
 "first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4495902562",
@@ -466,7 +1285,7 @@
 "remote": false,
 "source_label": "LinkedIn",
 "first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4495905190",
@@ -492,7 +1311,7 @@
 "remote": false,
 "source_label": "LinkedIn",
 "first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4495917637",
@@ -557,7 +1376,7 @@
 "remote": false,
 "source_label": "LinkedIn",
 "first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4496331086",
@@ -621,461 +1440,6 @@
 "posted": "2026-11-29T00:00:00+00:00",
 "remote": false,
 "source_label": "LinkedIn",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:nvidia:JR2017867",
-"title": "Senior Solution Architect, Cloud Infrastructure-DevOps",
-"company": "NVIDIA",
-"location": "India, Mumbai",
-"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Mumbai/Senior-Solution-Architect--Cloud-Infrastructure-DevOps_JR2017867",
-"source": "workday",
-"posted": "2026-10-31T08:37:21+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:26980991",
-"title": "Reactivate Your Career Program – Python Developer",
-"company": "Citi",
-"location": "Pune Maharashtra India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Reactivate-Your-Career-Program---Python-Developer_26980991",
-"source": "workday",
-"posted": "2026-10-31T08:36:16+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:25909874",
-"title": "Officer - Data Engineer (Big Data, Python, PySpark)",
-"company": "Citi",
-"location": "Pune Maharashtra India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Officer---Data-Engineer--Big-Data--Python--PySpark-_25909874",
-"source": "workday",
-"posted": "2026-10-31T08:36:14+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:25883567",
-"title": "Officer- ETL Automation tester -QA - C10 -Hybrid- PUNE",
-"company": "Citi",
-"location": "Pune Maharashtra India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Officer--ETL-Automation-tester--QA---C10--Hybrid--PUNE_25883567",
-"source": "workday",
-"posted": "2026-10-31T08:36:08+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:26998352",
-"title": "Production Support Engineer - Cloud, Kubernetes",
-"company": "Citi",
-"location": "Pune Maharashtra India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Production-Support-Engineer---Cloud--Kubernetes_26998352-1",
-"source": "workday",
-"posted": "2026-10-31T08:36:07+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:26964349",
-"title": "Full Stack App Development Manager AVP",
-"company": "Citi",
-"location": "Pune Maharashtra India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Full-Stack-App-Development-Manager---C12---PUNE_26964349",
-"source": "workday",
-"posted": "2026-10-31T08:36:05+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:25837678",
-"title": "Java Backend Engineer AVP/VP - Pune",
-"company": "Citi",
-"location": "Pune Maharashtra India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Java-Backend-Engineer-AVP-VP---Pune_25837678-6",
-"source": "workday",
-"posted": "2026-10-31T08:36:04+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:25867640",
-"title": "Bigdata Developer - C10",
-"company": "Citi",
-"location": "Pune Maharashtra India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Bigdata-Developer---C10_25867640",
-"source": "workday",
-"posted": "2026-10-31T08:36:03+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:26998700",
-"title": "Lead API Developer",
-"company": "Citi",
-"location": "Pune Maharashtra India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Lead-API-Developer_26998700-1",
-"source": "workday",
-"posted": "2026-10-31T08:36:03+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:24760472",
-"title": "Senior Big Data Developer",
-"company": "Citi",
-"location": "Pune Maharashtra India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Senior-Big-Data-Developer_24760472",
-"source": "workday",
-"posted": "2026-10-31T08:36:03+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:24804011",
-"title": "Product Developer - C12 - MUMBAI",
-"company": "Citi",
-"location": "Mumbai Maharashtra India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Product-Developer---C12---MUMBAI_24804011",
-"source": "workday",
-"posted": "2026-10-31T08:36:03+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:26995347",
-"title": "Python Angular Fullstack Developer",
-"company": "Citi",
-"location": "Bangaluru Karnataka India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Bangaluru-Karnataka-India/Specialized-Analytics-Senior-Analyst_26995347",
-"source": "workday",
-"posted": "2026-10-31T08:36:03+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:26965522",
-"title": "Vermilion Developer",
-"company": "Citi",
-"location": "Gurgaon Haryana India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Gurgaon-Haryana-India/Performance-Reporting-Analyst_26965522",
-"source": "workday",
-"posted": "2026-10-31T08:36:02+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:26965263",
-"title": "Data Engineer - Python, AI",
-"company": "Citi",
-"location": "Pune Maharashtra India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Data-Engineer---Python--AI_26965263",
-"source": "workday",
-"posted": "2026-10-31T08:35:59+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:261001252",
-"title": "Bigdata Backend Engineer",
-"company": "Citi",
-"location": "Chennai Tamil Nadu India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Chennai-Tamil-Nadu-India/Bigdata-Backend-Engineer_261001252",
-"source": "workday",
-"posted": "2026-10-31T08:35:56+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:261004026",
-"title": "Senior Full Stack Engineer",
-"company": "Citi",
-"location": "Pune Maharashtra India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Senior-Full-Stack-Engineer_261004026",
-"source": "workday",
-"posted": "2026-10-31T08:35:56+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:25840727",
-"title": "Data Engineer - C11",
-"company": "Citi",
-"location": "Pune Maharashtra India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Data-Engineer---C11_25840727",
-"source": "workday",
-"posted": "2026-10-31T08:35:55+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:25840723",
-"title": "Data Engineer - C10",
-"company": "Citi",
-"location": "Pune Maharashtra India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Data-Engineer---C10_25840723",
-"source": "workday",
-"posted": "2026-10-31T08:35:55+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:26994805",
-"title": "Java Microservices Senior Engineer",
-"company": "Citi",
-"location": "Pune Maharashtra India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Java-Microservices-Senior-Engineer_26994805",
-"source": "workday",
-"posted": "2026-10-31T08:35:55+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:citi:26996009",
-"title": "Fullstack Developer",
-"company": "Citi",
-"location": "Pune Maharashtra India",
-"url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fullstack-Developer_26996009",
-"source": "workday",
-"posted": "2026-10-31T08:35:55+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:nvidia:JR2021991",
-"title": "Senior Developer Relations Manager",
-"company": "NVIDIA",
-"location": "India, Bengaluru",
-"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Developer-Relations-Manager_JR2021991",
-"source": "workday",
-"posted": "2026-10-31T08:35:07+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:nvidia:JR2022000",
-"title": "Senior Developer Relations Manager, Robotics",
-"company": "NVIDIA",
-"location": "India, Bengaluru",
-"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Developer-Relations-Manager--Robotics_JR2022000-1",
-"source": "workday",
-"posted": "2026-10-31T08:35:07+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:nvidia:JR2023131",
-"title": "Senior Developer Relations Manager - FSI",
-"company": "NVIDIA",
-"location": "India, Mumbai",
-"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Mumbai/Senior-Developer-Relations-Manager---FSI_JR2023131",
-"source": "workday",
-"posted": "2026-10-31T08:35:07+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:nvidia:JR2021897",
-"title": "Senior System Software Engineer - LocalAI",
-"company": "NVIDIA",
-"location": "India, Pune",
-"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-System-Software-Engineer---LocalAI_JR2021897",
-"source": "workday",
-"posted": "2026-10-31T08:35:05+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:nvidia:JR2025832",
-"title": "Senior Compute System Software Engineer",
-"company": "NVIDIA",
-"location": "India, Bengaluru",
-"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Compute-System-Software-Engineer_JR2025832-1",
-"source": "workday",
-"posted": "2026-10-31T08:35:05+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:nvidia:JR2026548",
-"title": "Senior System Security Software Engineer",
-"company": "NVIDIA",
-"location": "India, Pune",
-"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Security-Software-Engineer_JR2026548",
-"source": "workday",
-"posted": "2026-10-31T08:35:05+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:nvidia:JR2026345",
-"title": "Senior System Software Engineer - Display",
-"company": "NVIDIA",
-"location": "India, Bengaluru",
-"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer---Display_JR2026345",
-"source": "workday",
-"posted": "2026-10-31T08:35:05+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:nvidia:JR2027113",
-"title": "Senior Software Engineer - IT Infrastructure",
-"company": "NVIDIA",
-"location": "India, Bengaluru",
-"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Software-Engineer---IT-Infrastructure_JR2027113",
-"source": "workday",
-"posted": "2026-10-31T08:35:05+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:nvidia:JR2012742",
-"title": "Senior System Software Engineer - GPU Virtualization",
-"company": "NVIDIA",
-"location": "India, Pune",
-"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-System-Software-Engineer---GPU-Virtualization_JR2012742",
-"source": "workday",
-"posted": "2026-10-31T08:35:05+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:nvidia:JR2016077",
-"title": "Senior Software Engineer, DriveAV - Autonomous Vehicles",
-"company": "NVIDIA",
-"location": "India, Bengaluru",
-"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Software-Engineer--DriveAV---Autonomous-Vehicles_JR2016077",
-"source": "workday",
-"posted": "2026-10-31T08:35:05+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:nvidia:JR2015568",
-"title": "Senior System Software Engineer, CUDA - Tegra",
-"company": "NVIDIA",
-"location": "India, Bengaluru",
-"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer--CUDA---Tegra_JR2015568",
-"source": "workday",
-"posted": "2026-10-31T08:35:05+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:nvidia:JR2022682",
-"title": "System Software Engineer, GPU Development Tools",
-"company": "NVIDIA",
-"location": "India, Bengaluru",
-"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer--GPU-Development-Tools_JR2022682",
-"source": "workday",
-"posted": "2026-10-31T08:35:05+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:nvidia:JR2024609",
-"title": "Senior System Software Engineer - GeForce NOW",
-"company": "NVIDIA",
-"location": "India, Pune",
-"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-System-Software-Engineer---GeForce-NOW_JR2024609-1",
-"source": "workday",
-"posted": "2026-10-31T08:35:05+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:nvidia:JR2025965",
-"title": "Senior Software Engineer - NVEX",
-"company": "NVIDIA",
-"location": "India, Bengaluru",
-"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Software-Engineer---NVEX_JR2025965",
-"source": "workday",
-"posted": "2026-10-31T08:35:04+00:00",
-"remote": false,
-"source_label": "Workday",
-"first_seen": "2026-11-30T08:34:43+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
-},
-{
-"id": "workday:nvidia:JR2026404",
-"title": "Senior System Software Engineer",
-"company": "NVIDIA",
-"location": "India, Pune",
-"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-System-Software-Engineer_JR2026404",
-"source": "workday",
-"posted": "2026-10-31T08:35:04+00:00",
-"remote": false,
-"source_label": "Workday",
 "first_seen": "2026-11-30T08:34:43+00:00",
 "last_seen": "2026-11-30T08:34:43+00:00"
 },
@@ -1727,7 +2091,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-29T20:38:08+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "workday:citi:26994301",
@@ -1753,7 +2117,7 @@
 "remote": false,
 "source_label": "Microsoft",
 "first_seen": "2026-11-29T07:36:27+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "workday:citi:261005970",
@@ -1831,7 +2195,7 @@
 "remote": false,
 "source_label": "Microsoft",
 "first_seen": "2026-11-29T07:36:27+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4471820271",
@@ -2559,7 +2923,7 @@
 "remote": false,
 "source_label": "Workday",
 "first_seen": "2026-11-28T20:12:17+00:00",
-"last_seen": "2026-11-29T07:36:27+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4484237982",
@@ -2598,7 +2962,7 @@
 "remote": false,
 "source_label": "Workday",
 "first_seen": "2026-11-28T20:12:17+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4496008090",
@@ -2845,7 +3209,7 @@
 "remote": false,
 "source_label": "Microsoft",
 "first_seen": "2026-11-28T07:56:36+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "workday:mastercard:R-289611",
@@ -2884,7 +3248,7 @@
 "remote": false,
 "source_label": "Lever",
 "first_seen": "2026-11-27T21:23:45+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4495804671",
@@ -3404,7 +3768,7 @@
 "remote": false,
 "source_label": "Workday",
 "first_seen": "2026-11-27T21:23:45+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "lever:9ae5ca62-3b5f-4bc4-9986-5c475f597223",
@@ -3443,7 +3807,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-27T08:42:53+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000163963208",
@@ -3456,7 +3820,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-27T08:42:53+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000163961938",
@@ -3482,7 +3846,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-27T08:42:53+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10615646",
@@ -3495,7 +3859,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-27T08:42:53+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10615615",
@@ -3508,7 +3872,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-27T08:42:53+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10615575",
@@ -3521,7 +3885,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-27T08:42:53+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4495581281",
@@ -3859,7 +4223,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-27T08:42:53+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162495859",
@@ -3872,7 +4236,7 @@
 "remote": true,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-27T08:42:53+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "workday:adobe:R173715",
@@ -3885,7 +4249,7 @@
 "remote": false,
 "source_label": "Workday",
 "first_seen": "2026-11-26T21:39:07+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8258573",
@@ -3898,7 +4262,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-26T21:39:07+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10615389",
@@ -3911,7 +4275,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-26T21:39:07+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10615371",
@@ -3924,7 +4288,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-26T21:39:07+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10614089",
@@ -4613,7 +4977,7 @@
 "remote": false,
 "source_label": "Lever",
 "first_seen": "2026-11-26T21:39:07+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "workday:adobe:R173706",
@@ -4626,7 +4990,7 @@
 "remote": false,
 "source_label": "Workday",
 "first_seen": "2026-11-26T08:28:42+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000163823439",
@@ -4639,7 +5003,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-26T08:28:42+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8393933",
@@ -4652,7 +5016,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-26T08:28:42+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "microsoft:1970393557076450",
@@ -4665,7 +5029,7 @@
 "remote": false,
 "source_label": "Microsoft",
 "first_seen": "2026-11-26T08:28:42+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000163804138",
@@ -4691,7 +5055,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-26T08:28:42+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10612743",
@@ -4912,7 +5276,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-26T08:28:42+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8417596",
@@ -4925,7 +5289,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-26T08:28:42+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8417588",
@@ -4938,7 +5302,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-26T08:28:42+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "workday:micron:JR111258",
@@ -5861,7 +6225,7 @@
 "remote": false,
 "source_label": "Workday",
 "first_seen": "2026-11-25T08:44:02+00:00",
-"last_seen": "2026-11-29T07:36:27+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10609447",
@@ -5874,7 +6238,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-25T08:44:02+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4494495001",
@@ -6173,7 +6537,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-24T22:31:42+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4494166282",
@@ -6849,7 +7213,7 @@
 "remote": false,
 "source_label": "Workday",
 "first_seen": "2026-11-24T09:59:31+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8411579",
@@ -6888,7 +7252,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-24T09:59:31+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10611676",
@@ -7928,7 +8292,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-23T23:58:17+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000163146999",
@@ -7941,7 +8305,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-23T07:47:33+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000163143149",
@@ -7954,7 +8318,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-23T07:47:33+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10610387",
@@ -7967,7 +8331,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-23T07:47:33+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10610382",
@@ -7980,7 +8344,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-23T07:47:33+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10606861",
@@ -7993,7 +8357,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-23T07:47:33+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4492371979",
@@ -8552,7 +8916,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-22T19:45:50+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4469161083",
@@ -9072,7 +9436,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-22T19:45:50+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4493305679",
@@ -9384,7 +9748,7 @@
 "remote": false,
 "source_label": "Workday",
 "first_seen": "2026-11-22T06:58:07+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "workday:adobe:R173660",
@@ -9397,7 +9761,7 @@
 "remote": false,
 "source_label": "Workday",
 "first_seen": "2026-11-22T06:58:07+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4493288054",
@@ -9917,7 +10281,7 @@
 "remote": false,
 "source_label": "Microsoft",
 "first_seen": "2026-11-21T19:22:32+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10602226",
@@ -10151,7 +10515,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-20T20:27:38+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8405805",
@@ -10164,7 +10528,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-20T20:27:38+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8405813",
@@ -10177,7 +10541,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-20T20:27:38+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "microsoft:1970393557074623",
@@ -10203,7 +10567,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-20T20:27:38+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162720478",
@@ -10216,7 +10580,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-20T20:27:38+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162700979",
@@ -10229,7 +10593,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-20T20:27:38+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162672689",
@@ -10242,7 +10606,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-20T20:27:38+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162671589",
@@ -10255,7 +10619,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-20T20:27:38+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4492573591",
@@ -10333,7 +10697,7 @@
 "remote": false,
 "source_label": "LinkedIn",
 "first_seen": "2026-11-20T20:27:38+00:00",
-"last_seen": "2026-11-21T07:17:19+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4492796934",
@@ -10853,7 +11217,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-20T20:27:38+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8242443",
@@ -10866,7 +11230,7 @@
 "remote": false,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-20T07:24:14+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4491692708",
@@ -11750,7 +12114,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-19T20:42:54+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162478029",
@@ -11763,7 +12127,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-19T20:42:54+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162475047",
@@ -11776,7 +12140,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-19T20:42:54+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8349028",
@@ -11789,7 +12153,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-19T20:42:54+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10609147",
@@ -11802,7 +12166,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-19T20:42:54+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10608525",
@@ -11815,7 +12179,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-19T20:42:54+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10609500",
@@ -11854,7 +12218,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-19T20:42:54+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10608895",
@@ -11880,7 +12244,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-19T20:42:54+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "workday:micron:JR115814",
@@ -11919,7 +12283,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-19T07:33:11+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162447108",
@@ -11932,7 +12296,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-19T07:33:11+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162443389",
@@ -11945,7 +12309,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-19T07:33:11+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162443126",
@@ -11997,7 +12361,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-19T07:33:11+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162434189",
@@ -12010,7 +12374,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-19T07:33:11+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162434099",
@@ -12023,7 +12387,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-19T07:33:11+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162433529",
@@ -12036,7 +12400,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-19T07:33:11+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162431489",
@@ -12049,7 +12413,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-19T07:33:11+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8358102",
@@ -12062,7 +12426,7 @@
 "remote": false,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-19T07:33:11+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4492285553",
@@ -12348,7 +12712,7 @@
 "remote": false,
 "source_label": "Microsoft",
 "first_seen": "2026-11-19T07:33:11+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162347249",
@@ -12400,7 +12764,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-18T20:37:44+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162238059",
@@ -12413,7 +12777,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-18T20:37:44+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162237068",
@@ -12426,7 +12790,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-18T20:37:44+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10606051",
@@ -12439,7 +12803,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-18T20:37:44+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4484094709",
@@ -13037,7 +13401,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-18T07:37:16+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162216869",
@@ -13089,7 +13453,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-18T07:37:16+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10607821",
@@ -13115,7 +13479,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-18T07:37:16+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4490834747",
@@ -13466,7 +13830,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-17T20:59:42+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8393931",
@@ -13479,7 +13843,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-17T20:59:42+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162099143",
@@ -13505,7 +13869,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-17T20:59:42+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162062079",
@@ -13518,7 +13882,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-17T20:59:42+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162061737",
@@ -13557,7 +13921,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-17T20:59:42+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8358101",
@@ -13570,7 +13934,7 @@
 "remote": false,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-17T20:59:42+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000162034219",
@@ -13583,7 +13947,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-17T20:59:42+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10607252",
@@ -14272,7 +14636,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-17T20:59:42+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "lever:8c290eb7-2f7a-40e3-9fae-f4e9b752dd85",
@@ -14285,7 +14649,7 @@
 "remote": false,
 "source_label": "Lever",
 "first_seen": "2026-11-17T08:00:34+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "microsoft:1970393556972795",
@@ -14298,7 +14662,7 @@
 "remote": false,
 "source_label": "Microsoft",
 "first_seen": "2026-11-17T08:00:34+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4490175999",
@@ -14675,7 +15039,7 @@
 "remote": false,
 "source_label": "Workday",
 "first_seen": "2026-11-17T08:00:34+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "workday:salesforce:JR368509",
@@ -14701,7 +15065,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-16T22:12:15+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8286487",
@@ -14714,7 +15078,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-16T22:12:15+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8237493",
@@ -14727,7 +15091,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-16T22:12:15+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8368463",
@@ -14740,7 +15104,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-16T22:12:15+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "microsoft:1970393557051000",
@@ -14753,7 +15117,7 @@
 "remote": false,
 "source_label": "Microsoft",
 "first_seen": "2026-11-16T22:12:15+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8377182",
@@ -14766,7 +15130,7 @@
 "remote": false,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-16T22:12:15+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "microsoft:1970393557040974",
@@ -14792,7 +15156,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-16T22:12:15+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000161763178",
@@ -14805,7 +15169,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-16T22:12:15+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "microsoft:1970393557006256",
@@ -16729,7 +17093,7 @@
 "remote": false,
 "source_label": "Microsoft",
 "first_seen": "2026-11-14T22:30:09+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000161260689",
@@ -16768,7 +17132,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-14T22:30:09+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4489320719",
@@ -17418,7 +17782,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-13T19:48:01+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000161475293",
@@ -18367,7 +18731,7 @@
 "remote": true,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-12T19:59:49+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10603674",
@@ -19082,7 +19446,7 @@
 "remote": false,
 "source_label": "Workday",
 "first_seen": "2026-11-12T07:18:15+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8358096",
@@ -19095,7 +19459,7 @@
 "remote": false,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-12T07:18:15+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000161220364",
@@ -19108,7 +19472,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-12T07:18:15+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000161220619",
@@ -19407,7 +19771,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-12T07:18:15+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "workday:citi:261005060",
@@ -19485,7 +19849,7 @@
 "remote": false,
 "source_label": "Microsoft",
 "first_seen": "2026-11-11T19:39:52+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8345801",
@@ -19498,7 +19862,7 @@
 "remote": false,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-11T19:39:52+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "microsoft:1970393557051177",
@@ -19511,7 +19875,7 @@
 "remote": false,
 "source_label": "Microsoft",
 "first_seen": "2026-11-11T19:39:52+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8358353",
@@ -19524,7 +19888,7 @@
 "remote": false,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-11T19:39:52+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "microsoft:1970393557047625",
@@ -19550,7 +19914,7 @@
 "remote": false,
 "source_label": "Microsoft",
 "first_seen": "2026-11-11T19:39:52+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10602293",
@@ -20265,7 +20629,7 @@
 "remote": true,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-11T06:34:57+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000160986535",
@@ -20278,7 +20642,7 @@
 "remote": true,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-11T06:34:57+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000160985589",
@@ -20291,7 +20655,7 @@
 "remote": true,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-11T06:34:57+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4489441473",
@@ -20460,7 +20824,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-10T19:48:21+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "microsoft:1970393557047820",
@@ -20486,7 +20850,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-10T19:48:21+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4489478155",
@@ -21084,7 +21448,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-10T07:25:23+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000160793778",
@@ -21097,7 +21461,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-10T07:25:23+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000160790108",
@@ -21110,7 +21474,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-10T07:25:23+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000160787594",
@@ -21123,7 +21487,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-10T07:25:23+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4488305158",
@@ -21331,7 +21695,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-10T07:25:23+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4487409943",
@@ -21370,7 +21734,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-09T22:26:34+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8139750",
@@ -21383,7 +21747,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-09T22:26:34+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000160603388",
@@ -21396,7 +21760,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-09T22:26:34+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000160600719",
@@ -21409,7 +21773,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-09T22:26:34+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000160578128",
@@ -21422,7 +21786,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-09T22:26:34+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4488895528",
@@ -23476,7 +23840,7 @@
 "remote": false,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-07T13:11:32+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4486638440",
@@ -24165,7 +24529,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-06T19:28:34+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8356850",
@@ -24178,7 +24542,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-06T19:28:34+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8357772",
@@ -25049,7 +25413,7 @@
 "remote": false,
 "source_label": "Amazon",
 "first_seen": "2026-11-06T06:55:01+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4485868307",
@@ -25556,7 +25920,7 @@
 "remote": false,
 "source_label": "LinkedIn",
 "first_seen": "2026-11-05T20:01:35+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4486587777",
@@ -26466,7 +26830,7 @@
 "remote": true,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-04T19:49:28+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000159553918",
@@ -26479,7 +26843,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-04T19:49:28+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10596464",
@@ -27454,7 +27818,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-04T06:34:06+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000159545668",
@@ -27584,7 +27948,7 @@
 "remote": true,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-04T06:34:06+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4486086968",
@@ -27727,7 +28091,7 @@
 "remote": false,
 "source_label": "Workday",
 "first_seen": "2026-11-03T19:31:13+00:00",
-"last_seen": "2026-11-29T07:36:27+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "workday:hp:3170446",
@@ -27740,7 +28104,7 @@
 "remote": false,
 "source_label": "Workday",
 "first_seen": "2026-11-03T19:31:13+00:00",
-"last_seen": "2026-11-29T07:36:27+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "workday:hp:3170444",
@@ -27753,7 +28117,7 @@
 "remote": false,
 "source_label": "Workday",
 "first_seen": "2026-11-03T19:31:13+00:00",
-"last_seen": "2026-11-29T07:36:27+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "workday:hp:3170468",
@@ -27766,7 +28130,7 @@
 "remote": false,
 "source_label": "Workday",
 "first_seen": "2026-11-03T19:31:13+00:00",
-"last_seen": "2026-11-29T07:36:27+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8026199",
@@ -27792,7 +28156,7 @@
 "remote": true,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-03T19:31:13+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000159306429",
@@ -27805,7 +28169,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-03T19:31:13+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "smartrecruiters:744000159306370",
@@ -27818,7 +28182,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-03T19:31:13+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "amazon:10595238",
@@ -30067,7 +30431,7 @@
 "remote": false,
 "source_label": "SmartRecruiters",
 "first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8926498002",
@@ -30080,7 +30444,7 @@
 "remote": false,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "greenhouse:8924868002",
@@ -30093,7 +30457,7 @@
 "remote": false,
 "source_label": "Greenhouse",
 "first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-30T08:34:43+00:00"
+"last_seen": "2026-12-01T02:22:08+00:00"
 },
 {
 "id": "linkedin:4485998657",
@@ -30395,383 +30759,6 @@
 "last_seen": "2026-11-02T21:44:49+00:00"
 },
 {
-"id": "linkedin:4311108198",
-"title": "Senior Software Engineer - Backend",
-"company": "Acceldata",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4311108198",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-24T09:59:31+00:00"
-},
-{
-"id": "linkedin:4469536558",
-"title": "Senior Software Engineer - ADAS C++ (ACC/SOA/TDA4)",
-"company": "Aptiv",
-"location": "Bengaluru East, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4469536558",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4419618148",
-"title": "Software Engineer 2",
-"company": "Platform Science",
-"location": "Chennai, Tamil Nadu, India",
-"url": "https://www.linkedin.com/jobs/view/4419618148",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-24T09:59:31+00:00"
-},
-{
-"id": "linkedin:4389741719",
-"title": "Senior Fullstack Developer, Software",
-"company": "Sherweb",
-"location": "Greater Kolkata Area",
-"url": "https://www.linkedin.com/jobs/view/4389741719",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4476681709",
-"title": "Senior Software Engineer (Java)",
-"company": "Applied Materials Korea",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4476681709",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4411192816",
-"title": "MTS / SMTS Backend Java Developer",
-"company": "Transaction Network Services (TNS)",
-"location": "Noida, Uttar Pradesh, India",
-"url": "https://www.linkedin.com/jobs/view/4411192816",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-23T07:47:33+00:00"
-},
-{
-"id": "linkedin:4483991466",
-"title": "Software Engineer",
-"company": "iTester Inc",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.linkedin.com/jobs/view/4483991466",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4450239176",
-"title": "Software Engineer",
-"company": "Cognite",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4450239176",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4485192935",
-"title": "DevOps Engineer",
-"company": "Scoutit",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.linkedin.com/jobs/view/4485192935",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4485411559",
-"title": "Assoc DevOps Engineer",
-"company": "TransUnion",
-"location": "Chennai, Tamil Nadu, India",
-"url": "https://www.linkedin.com/jobs/view/4485411559",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4485956178",
-"title": "DevOps Platform Engineer",
-"company": "ACURA SOLUTIONS LTD",
-"location": "Kerala, India",
-"url": "https://www.linkedin.com/jobs/view/4485956178",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4485421227",
-"title": "Senior Data Engineer",
-"company": "Newdream Data Systems",
-"location": "Tiruchirappalli, Tamil Nadu, India",
-"url": "https://www.linkedin.com/jobs/view/4485421227",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4350270056",
-"title": "FMRE- Data Engineer- Senior Associate",
-"company": "PwC Acceleration Center India",
-"location": "Bengaluru East, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4350270056",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4466989265",
-"title": "Senior Software Engineer- Python/MySQL",
-"company": "ScienceLogic",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.linkedin.com/jobs/view/4466989265",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-23T07:47:33+00:00"
-},
-{
-"id": "linkedin:4449258255",
-"title": "Python Kubernetes Specialist II",
-"company": "Arcadis",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4449258255",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4483988947",
-"title": "Full Stack Developer",
-"company": "SCIKIQ",
-"location": "Gurgaon, Haryana, India",
-"url": "https://www.linkedin.com/jobs/view/4483988947",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4121804566",
-"title": "Senior Java Developer",
-"company": "QuinStreet",
-"location": "Pune City, Maharashtra, India",
-"url": "https://www.linkedin.com/jobs/view/4121804566",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4483983773",
-"title": "Full Stack Engineer",
-"company": "Dev Satva",
-"location": "Ahmedabad, Gujarat, India",
-"url": "https://www.linkedin.com/jobs/view/4483983773",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4478085342",
-"title": "Senior Software Engineer - Full Stack",
-"company": "Codal",
-"location": "Ahmedabad, Gujarat, India",
-"url": "https://www.linkedin.com/jobs/view/4478085342",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-03T06:54:44+00:00"
-},
-{
-"id": "linkedin:4485404931",
-"title": "Full Stack Developer",
-"company": "Brela Innovations Private Limited",
-"location": "Kanpur, Uttar Pradesh, India",
-"url": "https://www.linkedin.com/jobs/view/4485404931",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4332404685",
-"title": "Staff Software Engineer- Backend",
-"company": "Acceldata",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4332404685",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-23T07:47:33+00:00"
-},
-{
-"id": "linkedin:4303883533",
-"title": "Software Engineer",
-"company": "Crunchyroll",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.linkedin.com/jobs/view/4303883533",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4414469117",
-"title": "Frontend (React) Engineering Lead - AITDS",
-"company": "Cognizant",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.linkedin.com/jobs/view/4414469117",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-24T09:59:31+00:00"
-},
-{
-"id": "linkedin:4476688503",
-"title": "Senior Software Engineer - Frontend (React/TypeScript)",
-"company": "Applied Materials India",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4476688503",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4469211086",
-"title": "React Js Developer II",
-"company": "United Airlines India Knowledge Center",
-"location": "Gurugram, Haryana, India",
-"url": "https://www.linkedin.com/jobs/view/4469211086",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4468010314",
-"title": "Specialist, Software Engineer - Angular Developer, India",
-"company": "Nationwide",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.linkedin.com/jobs/view/4468010314",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4485415787",
-"title": "DevOps / SRE Lead",
-"company": "Spyne",
-"location": "Gurugram, Haryana, India",
-"url": "https://www.linkedin.com/jobs/view/4485415787",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4450342796",
-"title": "Sub System Test Engineer – IXL - Railway Infrastructure",
-"company": "Siemens",
-"location": "Pune Division, Maharashtra, India",
-"url": "https://www.linkedin.com/jobs/view/4450342796",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4440780662",
-"title": "Software Test Automation Engineering Lead (Bangalore)",
-"company": "Trintech",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4440780662",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-02T06:17:11+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
 "id": "workday:pwc:DB_009149",
 "title": "IN_Specialist 3_Python Developer_D&A_Advisory_PAN India",
 "company": "PwC",
@@ -30783,422 +30770,6 @@
 "source_label": "Workday",
 "first_seen": "2026-11-01T13:36:54+00:00",
 "last_seen": "2026-11-14T18:11:44+00:00"
-},
-{
-"id": "linkedin:4459881066",
-"title": "Software Development Engineer, PXT Case Management System",
-"company": "Amazon",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.linkedin.com/jobs/view/4459881066",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4478064935",
-"title": "Dotnet Developer",
-"company": "NTT DATA North America",
-"location": "Gurgaon, Haryana, India",
-"url": "https://www.linkedin.com/jobs/view/4478064935",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4485955198",
-"title": "Senior Software Engineer - Backend (Java)",
-"company": "PayPal",
-"location": "Chennai, Tamil Nadu, India",
-"url": "https://www.linkedin.com/jobs/view/4485955198",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-24T09:59:31+00:00"
-},
-{
-"id": "linkedin:4439264083",
-"title": "Cloud Presales Architect",
-"company": "NTT DATA, Inc.",
-"location": "Mumbai Metropolitan Region",
-"url": "https://www.linkedin.com/jobs/view/4439264083",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-24T09:59:31+00:00"
-},
-{
-"id": "linkedin:4450089781",
-"title": "Software Engineer II - Cloud Platform",
-"company": "Guidewire Software",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4450089781",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4449738727",
-"title": "\"Java Backend\" and \"Cloud Platform\" Lead",
-"company": "Qualcomm",
-"location": "Greater Hyderabad Area",
-"url": "https://www.linkedin.com/jobs/view/4449738727",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-23T07:47:33+00:00"
-},
-{
-"id": "linkedin:4422473108",
-"title": "Product Manager II - Cloud Infrastructure",
-"company": "Appian",
-"location": "Chennai, Tamil Nadu, India",
-"url": "https://www.linkedin.com/jobs/view/4422473108",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4441999570",
-"title": "Lead Data Engineer",
-"company": "USP",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.linkedin.com/jobs/view/4441999570",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4485953378",
-"title": "Senior Data Engineer",
-"company": "Bureau",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4485953378",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4485179368",
-"title": "Azure Data Engineer",
-"company": "Persistent Systems",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.linkedin.com/jobs/view/4485179368",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-01T13:36:54+00:00"
-},
-{
-"id": "linkedin:4485931581",
-"title": "Data Engineer – AWS Data Stack, APIs & Agentic AI",
-"company": "Innova ESI",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4485931581",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-01T13:36:54+00:00"
-},
-{
-"id": "linkedin:4483979770",
-"title": "Senior Python Developer (Python + SSH), 5+yrs,Bangalore,Immediate Joiners only",
-"company": "Global Technologies",
-"location": "Bengaluru South, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4483979770",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-01T13:36:54+00:00"
-},
-{
-"id": "linkedin:4479090890",
-"title": "Associcate Python Developer- Backend (Commercialization Technology)",
-"company": "Amgen",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.linkedin.com/jobs/view/4479090890",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4478071176",
-"title": "TPLM - Java Technical Lead - CRDS",
-"company": "BNP Paribas",
-"location": "Mumbai, Maharashtra, India",
-"url": "https://www.linkedin.com/jobs/view/4478071176",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4478309476",
-"title": "Senior Software Engineer (Java/SpringBoot) (m/f/x)",
-"company": "Atolls",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4478309476",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-22T19:45:50+00:00"
-},
-{
-"id": "linkedin:4460376859",
-"title": "Staff Software Engineer - Java",
-"company": "Commonwealth Bank",
-"location": "Bengaluru East, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4460376859",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-01T13:36:54+00:00"
-},
-{
-"id": "linkedin:4442438711",
-"title": "Java AWS Senior Developer",
-"company": "Mphasis",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4442438711",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-22T19:45:50+00:00"
-},
-{
-"id": "linkedin:4485189866",
-"title": "Java FSD",
-"company": "NovBliss",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4485189866",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-01T13:36:54+00:00"
-},
-{
-"id": "linkedin:4485405122",
-"title": ".NET Full Stack Developer",
-"company": "Persistent Systems",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.linkedin.com/jobs/view/4485405122",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-01T13:36:54+00:00"
-},
-{
-"id": "linkedin:4428711242",
-"title": "Developer",
-"company": "IDFC FIRST Bank",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4428711242",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-22T19:45:50+00:00"
-},
-{
-"id": "linkedin:4485197843",
-"title": "Sr Node.js Backend Developer",
-"company": "Puffin Technologies Pvt. Ltd.",
-"location": "Chandigarh, India",
-"url": "https://www.linkedin.com/jobs/view/4485197843",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4458083815",
-"title": "UI Developer",
-"company": "Mouser",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4458083815",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4485941600",
-"title": "Front End Developer",
-"company": "ktree.com",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.linkedin.com/jobs/view/4485941600",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-01T13:36:54+00:00"
-},
-{
-"id": "linkedin:4466908329",
-"title": "Software Engineer - Cloud SRE",
-"company": "eBay",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4466908329",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-23T07:47:33+00:00"
-},
-{
-"id": "linkedin:4454450727",
-"title": "Senior DevOps & Infrastructure Automation Lead (SRE / Security & Platform Operations) Provide your feedback on BizChat",
-"company": "Infosys",
-"location": "Bengaluru East, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4454450727",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-22T19:45:50+00:00"
-},
-{
-"id": "linkedin:4478089662",
-"title": "Senior QA / SDET Engineer",
-"company": "TTEC Digital",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.linkedin.com/jobs/view/4478089662",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-23T07:47:33+00:00"
-},
-{
-"id": "linkedin:4485185864",
-"title": "KYC QA Test Engineer",
-"company": "ACURA SOLUTIONS LTD",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4485185864",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4422959298",
-"title": "Senior Engineer - Software Development Engineer in Test (SDET) - Platform Modernization",
-"company": "LPL Financial Global Capability Center",
-"location": "Greater Hyderabad Area",
-"url": "https://www.linkedin.com/jobs/view/4422959298",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-23T07:47:33+00:00"
-},
-{
-"id": "linkedin:4420716689",
-"title": "Robotics Software Test Engineer (Universal Robots, Bangalore - India)",
-"company": "Universal Robots",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4420716689",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T13:36:54+00:00",
-"last_seen": "2026-11-02T06:17:11+00:00"
-},
-{
-"id": "linkedin:4485946007",
-"title": "Python Full Stack Developer Jobs in Chennai | LetzBizz",
-"company": "LetzBizz",
-"location": "Chennai, Tamil Nadu, India",
-"url": "https://www.linkedin.com/jobs/view/4485946007",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T06:15:27+00:00",
-"last_seen": "2026-11-01T06:15:27+00:00"
-},
-{
-"id": "linkedin:4485940012",
-"title": "Mercari India - Senior Software Engineer - Backend Technologies",
-"company": "Mercari India",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.linkedin.com/jobs/view/4485940012",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T06:15:27+00:00",
-"last_seen": "2026-11-01T06:15:27+00:00"
-},
-{
-"id": "linkedin:4485164949",
-"title": "Frontend Developer",
-"company": "Skill College",
-"location": "Ahmedabad, Gujarat, India",
-"url": "https://www.linkedin.com/jobs/view/4485164949",
-"source": "linkedin",
-"posted": "2026-11-01T00:00:00+00:00",
-"remote": false,
-"source_label": "LinkedIn",
-"first_seen": "2026-11-01T06:15:27+00:00",
-"last_seen": "2026-11-01T13:36:54+00:00"
 }
 ]
 }
